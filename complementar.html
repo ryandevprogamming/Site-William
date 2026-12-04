@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Movimentações – Estoque Fácil</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app">
+    <aside id="sidebar">
+      <div class="marca"><img src="imagens/logo.png" alt="Logo"> Estoque Fácil</div>
+      <nav>
+        <ul>
+          <li><a href="dashboard.html" >📊 Dashboard</a></li>
+          <li><a href="listagem.html" >📦 Produtos</a></li>
+          <li><a href="cadastro.html" >➕ Novo Produto</a></li>
+          <li><a href="complementar.html" class="ativo">🔄 Movimentações</a></li>
+          <li><a href="login.html">🚪 Sair</a></li>
+        </ul>
+      </nav>
+    </aside>
+    <div class="conteudo">
+      <header class="topo">
+        <h2>Estoque Fácil – Sistema de Gerenciamento de Estoque</h2>
+        <div class="usuario"><div class="avatar">M</div><span>Maria Silva<br><small>Administradora</small></span></div>
+      </header>
+      <main>
+        <h1>Controle de Movimentações</h1>
+        <p class="subtitulo">Histórico de entradas e saídas de produtos</p>
+        <section class="ferramentas">
+          <select><option>Todos os tipos</option><option>Entrada</option><option>Saída</option></select>
+          <input type="date">
+          <button type="button" class="btn">Filtrar</button>
+          <button type="button" class="btn btn-sec">Exportar relatório</button>
+        </section>
+        <div class="tabela-wrap">
+          <table>
+            <thead><tr><th>Data</th><th>Produto</th><th>Tipo</th><th>Qtd.</th><th>Responsável</th></tr></thead>
+            <tbody>
+              <tr><td>01/12/2026</td><td>Cabo HDMI 2m</td><td><span class="badge b-verde">Entrada</span></td><td>40</td><td>Maria Silva</td></tr>
+              <tr><td>01/12/2026</td><td>Mouse USB</td><td><span class="badge b-amarelo">Saída</span></td><td>15</td><td>João Pereira</td></tr>
+              <tr><td>30/11/2026</td><td>Papel A4 (resma)</td><td><span class="badge b-amarelo">Saída</span></td><td>60</td><td>Ana Souza</td></tr>
+              <tr><td>29/11/2026</td><td>Parafuso 6mm (cx)</td><td><span class="badge b-verde">Entrada</span></td><td>100</td><td>Maria Silva</td></tr>
+              <tr><td>28/11/2026</td><td>Luva de proteção</td><td><span class="badge b-amarelo">Saída</span></td><td>25</td><td>João Pereira</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </main>
+      <footer>&copy; 2026 Estoque Fácil</footer>
+    </div>
+  </div>
+</body>
+</html>

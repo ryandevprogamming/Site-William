@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Produtos – Estoque Fácil</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app">
+    <aside id="sidebar">
+      <div class="marca"><img src="imagens/logo.png" alt="Logo"> Estoque Fácil</div>
+      <nav>
+        <ul>
+          <li><a href="dashboard.html" >📊 Dashboard</a></li>
+          <li><a href="listagem.html" class="ativo">📦 Produtos</a></li>
+          <li><a href="cadastro.html" >➕ Novo Produto</a></li>
+          <li><a href="complementar.html" >🔄 Movimentações</a></li>
+          <li><a href="login.html">🚪 Sair</a></li>
+        </ul>
+      </nav>
+    </aside>
+    <div class="conteudo">
+      <header class="topo">
+        <h2>Estoque Fácil – Sistema de Gerenciamento de Estoque</h2>
+        <div class="usuario"><div class="avatar">M</div><span>Maria Silva<br><small>Administradora</small></span></div>
+      </header>
+      <main>
+        <h1>Produtos em Estoque</h1>
+        <p class="subtitulo">Consulte e gerencie os produtos cadastrados</p>
+        <section class="ferramentas">
+          <input type="text" placeholder="🔍 Pesquisar por nome ou código...">
+          <a href="cadastro.html" class="btn">+ Novo produto</a>
+        </section>
+        <div class="tabela-wrap">
+          <table>
+            <thead><tr><th>Código</th><th>Produto</th><th>Categoria</th><th>Qtd.</th><th>Preço</th><th>Situação</th><th>Ações</th></tr></thead>
+            <tbody>
+              <tr><td>P001</td><td>Mouse USB</td><td>Informática</td><td>85</td><td>R$ 29,90</td><td><span class="badge b-verde">Normal</span></td><td class="acoes"><a href="#">Ver</a><a href="cadastro.html">Editar</a><a href="#" class="excluir">Excluir</a></td></tr>
+              <tr><td>P002</td><td>Cabo HDMI 2m</td><td>Informática</td><td>120</td><td>R$ 24,50</td><td><span class="badge b-verde">Normal</span></td><td class="acoes"><a href="#">Ver</a><a href="cadastro.html">Editar</a><a href="#" class="excluir">Excluir</a></td></tr>
+              <tr><td>P003</td><td>Parafuso 6mm (cx)</td><td>Ferragens</td><td>12</td><td>R$ 18,00</td><td><span class="badge b-vermelho">Baixo</span></td><td class="acoes"><a href="#">Ver</a><a href="cadastro.html">Editar</a><a href="#" class="excluir">Excluir</a></td></tr>
+              <tr><td>P004</td><td>Papel A4 (resma)</td><td>Papelaria</td><td>40</td><td>R$ 27,90</td><td><span class="badge b-amarelo">Atenção</span></td><td class="acoes"><a href="#">Ver</a><a href="cadastro.html">Editar</a><a href="#" class="excluir">Excluir</a></td></tr>
+              <tr><td>P005</td><td>Luva de proteção</td><td>EPI</td><td>5</td><td>R$ 9,90</td><td><span class="badge b-vermelho">Baixo</span></td><td class="acoes"><a href="#">Ver</a><a href="cadastro.html">Editar</a><a href="#" class="excluir">Excluir</a></td></tr>
+              <tr><td>P006</td><td>Fita isolante</td><td>Elétrica</td><td>8</td><td>R$ 6,50</td><td><span class="badge b-vermelho">Baixo</span></td><td class="acoes"><a href="#">Ver</a><a href="cadastro.html">Editar</a><a href="#" class="excluir">Excluir</a></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </main>
+      <footer>&copy; 2026 Estoque Fácil</footer>
+    </div>
+  </div>
+</body>
+</html>

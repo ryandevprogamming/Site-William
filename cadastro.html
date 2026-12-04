@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro de Produto – Estoque Fácil</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app">
+    <aside id="sidebar">
+      <div class="marca"><img src="imagens/logo.png" alt="Logo"> Estoque Fácil</div>
+      <nav>
+        <ul>
+          <li><a href="dashboard.html" >📊 Dashboard</a></li>
+          <li><a href="listagem.html" >📦 Produtos</a></li>
+          <li><a href="cadastro.html" class="ativo">➕ Novo Produto</a></li>
+          <li><a href="complementar.html" >🔄 Movimentações</a></li>
+          <li><a href="login.html">🚪 Sair</a></li>
+        </ul>
+      </nav>
+    </aside>
+    <div class="conteudo">
+      <header class="topo">
+        <h2>Estoque Fácil – Sistema de Gerenciamento de Estoque</h2>
+        <div class="usuario"><div class="avatar">M</div><span>Maria Silva<br><small>Administradora</small></span></div>
+      </header>
+      <main>
+        <h1>Cadastro de Produto</h1>
+        <p class="subtitulo">Preencha os dados do novo produto</p>
+        <section class="form-box">
+          <form action="listagem.html" method="get">
+            <div class="form-grid">
+              <div><label for="nome">Nome do produto</label><input type="text" id="nome" name="nome" placeholder="Ex.: Mouse USB"></div>
+              <div><label for="codigo">Código</label><input type="text" id="codigo" name="codigo" placeholder="Ex.: P007"></div>
+              <div>
+                <label for="categoria">Categoria</label>
+                <select id="categoria" name="categoria">
+                  <option>Informática</option><option>Ferragens</option><option>Papelaria</option><option>EPI</option><option>Elétrica</option>
+                </select>
+              </div>
+              <div>
+                <label for="fornecedor">Fornecedor</label>
+                <select id="fornecedor" name="fornecedor">
+                  <option>Tech Distribuidora</option><option>Ferramentas Minas</option><option>Papel &amp; Cia</option>
+                </select>
+              </div>
+              <div><label for="qtd">Quantidade inicial</label><input type="number" id="qtd" name="qtd" min="0" placeholder="0"></div>
+              <div><label for="minimo">Estoque mínimo</label><input type="number" id="minimo" name="minimo" min="0" placeholder="0"></div>
+              <div><label for="preco">Preço de venda (R$)</label><input type="number" id="preco" name="preco" step="0.01" placeholder="0,00"></div>
+              <div><label for="data">Data de entrada</label><input type="date" id="data" name="data"></div>
+              <fieldset class="inteira">
+                <legend>Unidade de medida</legend>
+                <label><input type="radio" name="unidade" value="un" checked> Unidade</label>
+                <label><input type="radio" name="unidade" value="cx"> Caixa</label>
+                <label><input type="radio" name="unidade" value="kg"> Quilo</label>
+              </fieldset>
+              <fieldset class="inteira">
+                <legend>Opções</legend>
+                <label><input type="checkbox" name="perecivel"> Produto perecível</label>
+                <label><input type="checkbox" name="fragil"> Frágil</label>
+                <label><input type="checkbox" name="alerta" checked> Alertar estoque baixo</label>
+              </fieldset>
+              <div class="inteira"><label for="descricao">Descrição</label><textarea id="descricao" name="descricao" rows="4" placeholder="Detalhes do produto..."></textarea></div>
+            </div>
+            <div class="botoes">
+              <button type="submit" class="btn">Salvar</button>
+              <a href="listagem.html" class="btn btn-sec">Cancelar</a>
+            </div>
+          </form>
+        </section>
+      </main>
+      <footer>&copy; 2026 Estoque Fácil</footer>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard – Estoque Fácil</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app">
+    <aside id="sidebar">
+      <div class="marca"><img src="imagens/logo.png" alt="Logo"> Estoque Fácil</div>
+      <nav>
+        <ul>
+          <li><a href="dashboard.html" class="ativo">📊 Dashboard</a></li>
+          <li><a href="listagem.html" >📦 Produtos</a></li>
+          <li><a href="cadastro.html" >➕ Novo Produto</a></li>
+          <li><a href="complementar.html" >🔄 Movimentações</a></li>
+          <li><a href="login.html">🚪 Sair</a></li>
+        </ul>
+      </nav>
+    </aside>
+    <div class="conteudo">
+      <header class="topo">
+        <h2>Estoque Fácil – Sistema de Gerenciamento de Estoque</h2>
+        <div class="usuario"><div class="avatar">M</div><span>Maria Silva<br><small>Administradora</small></span></div>
+      </header>
+      <main>
+        <h1>Dashboard</h1>
+        <p class="subtitulo">Resumo geral do estoque</p>
+        <section class="cards">
+          <article class="card"><span>Total de produtos</span><strong>1.248</strong></article>
+          <article class="card alerta"><span>Estoque baixo</span><strong>23</strong></article>
+          <article class="card entrada"><span>Entradas no mês</span><strong>312</strong></article>
+          <article class="card saida"><span>Saídas no mês</span><strong>287</strong></article>
+        </section>
+        <div class="duas-colunas">
+          <section class="painel">
+            <h3>⚠️ Produtos com estoque baixo</h3>
+            <div class="tabela-wrap"><table>
+              <thead><tr><th>Produto</th><th>Qtd.</th><th>Mínimo</th></tr></thead>
+              <tbody>
+                <tr><td>Parafuso 6mm</td><td>12</td><td>50</td></tr>
+                <tr><td>Fita isolante</td><td>8</td><td>20</td></tr>
+                <tr><td>Luva de proteção</td><td>5</td><td>30</td></tr>
+              </tbody>
+            </table></div>
+          </section>
+          <section class="painel">
+            <h3>🔄 Últimas movimentações</h3>
+            <div class="tabela-wrap"><table>
+              <thead><tr><th>Produto</th><th>Tipo</th><th>Qtd.</th></tr></thead>
+              <tbody>
+                <tr><td>Cabo HDMI</td><td><span class="badge b-verde">Entrada</span></td><td>40</td></tr>
+                <tr><td>Mouse USB</td><td><span class="badge b-amarelo">Saída</span></td><td>15</td></tr>
+                <tr><td>Papel A4</td><td><span class="badge b-amarelo">Saída</span></td><td>60</td></tr>
+              </tbody>
+            </table></div>
+          </section>
+        </div>
+      </main>
+      <footer>&copy; 2026 Estoque Fácil</footer>
+    </div>
+  </div>
+</body>
+</html>
